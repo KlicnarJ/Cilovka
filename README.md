@@ -1,17 +1,26 @@
-# cilovka
+# Cílovka 🎯
 
-Aplikace na zapisování výsledků jednotlivců v metané.
+Multiplatformní aplikace pro hráče **metané (Eisstockschießen)** určená k pohodlnému zaznamenávání her, sledování výkonů po disciplínách a následné analýze výsledků.
 
-## Getting Started
+🌐 **Živá webová verze (PWA):** [klicnar.cz/cilovka](https://www.klicnar.cz/cilovka)  
+📱 **Android aplikace (APK):** [Stáhnout z GitHub Releases](https://github.com/KlicnarJ/Cilovka/releases)
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Hlavní funkce
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Záznam her a disciplín** – rychlé zadávání skóre v průběhu hry nebo tréninku pro oba povrchy (led i asfalt).
+- **Detailní statistiky** – přehled celkových průměrů, maxim a vývoje výsledků po jednotlivých disciplínách.
+- **Porovnávání her** – vizuální porovnání výkonů pomocí přehledných grafů (sloupcové a koláčové grafy).
+- **Export a sdílení** – možnost vygenerovat a sdílet výsledky (včetně exportu do PDF a obrázku/PNG).
+- **Offline podpora** – veškerá data se ukládají lokálně přímo v zařízení, takže aplikace funguje bez problémů i bez připojení k internetu.
+- **Tmavý i světlý režim** – přizpůsobitelný vzhled podle preference uživatele.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## 🛠️ Použité technologie
+
+- **[Flutter](https://flutter.dev/) & Dart** – základ pro Android i webovou (PWA) verzi z jedné kódové základny.
+- **`fl_chart`** – vykreslování grafů a vizualizace statistik.
+- **`pdf` & `screenshot`** – generování reportů a sdílení výsledků.
+- **`shared_preferences`** – lokální ukládání historie her a nastavení.
+- **`share_plus` & `url_launcher`** – sdílení exportovaných souborů a otevírání odkazů.
