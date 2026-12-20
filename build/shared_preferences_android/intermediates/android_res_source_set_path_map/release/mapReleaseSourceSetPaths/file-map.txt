@@ -1,8 +1,0 @@
-io.flutter.plugins.sharedpreferences.shared_preferences_android-main-0 C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.27\android\src\main\res
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-1 C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.27\android\src\release\res
-io.flutter.plugins.sharedpreferences.shared_preferences_android-pngs-2 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\generated\res\pngs\release
-io.flutter.plugins.sharedpreferences.shared_preferences_android-updated_navigation_xml-3 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\generated\updated_navigation_xml\release
-io.flutter.plugins.sharedpreferences.shared_preferences_android-mergeReleaseResources-4 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\intermediates\incremental\release\mergeReleaseResources\merged.dir
-io.flutter.plugins.sharedpreferences.shared_preferences_android-mergeReleaseResources-5 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\intermediates\incremental\release\mergeReleaseResources\stripped.dir
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-6 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\intermediates\merged_res\release\mergeReleaseResources
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-7 C:\Users\klicn\StudioProjects\cilovka\build\shared_preferences_android\intermediates\packaged_res\release\packageReleaseResources

@@ -1,8 +1,0 @@
-klicnar.cz.cilovka.app-main-0 C:\Users\klicn\StudioProjects\cilovka\android\app\src\main\res
-klicnar.cz.cilovka.app-release-1 C:\Users\klicn\StudioProjects\cilovka\android\app\src\release\res
-klicnar.cz.cilovka.app-pngs-2 C:\Users\klicn\StudioProjects\cilovka\build\app\generated\res\pngs\release
-klicnar.cz.cilovka.app-updated_navigation_xml-3 C:\Users\klicn\StudioProjects\cilovka\build\app\generated\updated_navigation_xml\release
-klicnar.cz.cilovka.app-packageReleaseResources-4 C:\Users\klicn\StudioProjects\cilovka\build\app\intermediates\incremental\release\packageReleaseResources\merged.dir
-klicnar.cz.cilovka.app-packageReleaseResources-5 C:\Users\klicn\StudioProjects\cilovka\build\app\intermediates\incremental\release\packageReleaseResources\stripped.dir
-klicnar.cz.cilovka.app-merged-not-compiled-resources-6 C:\Users\klicn\StudioProjects\cilovka\build\app\intermediates\merged-not-compiled-resources\release
-klicnar.cz.cilovka.app-release-7 C:\Users\klicn\StudioProjects\cilovka\build\app\intermediates\merged_res\release\mergeReleaseResources

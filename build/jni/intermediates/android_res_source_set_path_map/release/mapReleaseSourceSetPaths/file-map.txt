@@ -1,8 +1,0 @@
-com.github.dart_lang.jni-main-0 C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\jni-1.0.3\android\src\main\res
-com.github.dart_lang.jni-release-1 C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\jni-1.0.3\android\src\release\res
-com.github.dart_lang.jni-pngs-2 C:\Users\klicn\StudioProjects\cilovka\build\jni\generated\res\pngs\release
-com.github.dart_lang.jni-updated_navigation_xml-3 C:\Users\klicn\StudioProjects\cilovka\build\jni\generated\updated_navigation_xml\release
-com.github.dart_lang.jni-mergeReleaseResources-4 C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\incremental\release\mergeReleaseResources\merged.dir
-com.github.dart_lang.jni-mergeReleaseResources-5 C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\incremental\release\mergeReleaseResources\stripped.dir
-com.github.dart_lang.jni-release-6 C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\merged_res\release\mergeReleaseResources
-com.github.dart_lang.jni-release-7 C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\packaged_res\release\packageReleaseResources
