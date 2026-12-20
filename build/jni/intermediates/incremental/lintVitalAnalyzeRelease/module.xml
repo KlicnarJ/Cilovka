@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\jni-1.0.3\android"
+    name=":jni"
+    type="LIBRARY"
+    maven="com.github.dart_lang.jni:jni:1.0"
+    agpVersion="9.1.0"
+    buildFolder="C:\Users\klicn\StudioProjects\cilovka\build\jni"
+    bootClassPath="C:\Users\klicn\AppData\Local\Android\Sdk\platforms\android-35\android.jar;C:\Users\klicn\AppData\Local\Android\sdk\build-tools\36.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-35"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

@@ -1,0 +1,30 @@
+<variant
+    name="release"
+    package="dev.fluttercommunity.plus.share"
+    minSdkVersion="21"
+    targetSdkVersion="36.0"
+    mergedManifest="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml"
+    manifestMergeReport="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\outputs\logs\manifest-merger-release-report.txt"
+    proguardFiles="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\intermediates\default_proguard_files\global\proguard-android-optimize.txt-9.1.0"
+    partialResultsDir="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\intermediates\lint_vital_partial_results\release\lintVitalAnalyzeRelease\out">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\release\java;src\main\kotlin;src\release\kotlin"
+        resDirectories="src\main\res;src\release\res"
+        assetsDirectories="src\main\assets;src\release\assets"
+        keepRulesDirectories="src\main\keepRules;src\release\keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\intermediates\javac\release\compileReleaseJavaWithJavac\classes;C:\Users\klicn\StudioProjects\cilovka\build\share_plus\tmp\kotlin-classes\release;C:\Users\klicn\StudioProjects\cilovka\build\share_plus\intermediates\compile_r_class_jar\release\generateReleaseRFile\R.jar"
+      type="MAIN"
+      applicationId="dev.fluttercommunity.plus.share"
+      generatedSourceFolders="C:\Users\klicn\StudioProjects\cilovka\build\share_plus\generated\ap_generated_sources\release\out"
+      desugaredMethodsFiles="C:\Users\klicn\.gradle\caches\9.3.1\transforms\a5adce6df7f084fdf0639aa187244b46\workspace\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

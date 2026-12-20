@@ -1,0 +1,31 @@
+<variant
+    name="release"
+    package="com.github.dart_lang.jni"
+    minSdkVersion="21"
+    targetSdkVersion="35"
+    mergedManifest="C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml"
+    manifestMergeReport="C:\Users\klicn\StudioProjects\cilovka\build\jni\outputs\logs\manifest-merger-release-report.txt"
+    proguardFiles="C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\default_proguard_files\global\proguard-android-optimize.txt-9.1.0"
+    consumerProguardFiles="consumer-rules.pro"
+    partialResultsDir="C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\lint_vital_partial_results\release\lintVitalAnalyzeRelease\out">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;C:\Users\klicn\AppData\Local\Pub\Cache\hosted\pub.dev\jni-1.0.3\java\src\main\java;src\release\java;src\main\kotlin;src\release\kotlin"
+        resDirectories="src\main\res;src\release\res"
+        assetsDirectories="src\main\assets;src\release\assets"
+        keepRulesDirectories="src\main\keepRules;src\release\keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\javac\release\compileReleaseJavaWithJavac\classes;C:\Users\klicn\StudioProjects\cilovka\build\jni\tmp\kotlin-classes\release;C:\Users\klicn\StudioProjects\cilovka\build\jni\intermediates\compile_r_class_jar\release\generateReleaseRFile\R.jar"
+      type="MAIN"
+      applicationId="com.github.dart_lang.jni"
+      generatedSourceFolders="C:\Users\klicn\StudioProjects\cilovka\build\jni\generated\ap_generated_sources\release\out"
+      desugaredMethodsFiles="C:\Users\klicn\.gradle\caches\9.3.1\transforms\a5adce6df7f084fdf0639aa187244b46\workspace\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>
